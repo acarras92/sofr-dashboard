@@ -1,68 +1,68 @@
 {
-  "date": "2026-11-27",
-  "timestamp": "2026-11-27T22:13:28.626Z",
+  "date": "2026-12-01",
+  "timestamp": "2026-12-01T04:02:11.263Z",
   "source": "CME Group — SOFR strip rates (fallback)",
-  "curveDate": "November-27-2026",
+  "curveDate": "December-1-2026",
   "forwardCurve": [
     {
-      "date": "December-26",
-      "year": 2026,
+      "date": "January-27",
+      "year": 2027,
+      "month": 1,
+      "sofr": 4.11671
+    },
+    {
+      "date": "March-27",
+      "year": 2027,
+      "month": 3,
+      "sofr": 4.22484
+    },
+    {
+      "date": "June-27",
+      "year": 2027,
+      "month": 6,
+      "sofr": 4.37923
+    },
+    {
+      "date": "December-27",
+      "year": 2027,
       "month": 12,
-      "sofr": 4.10441
+      "sofr": 4.6058
     },
     {
-      "date": "February-27",
-      "year": 2027,
-      "month": 2,
-      "sofr": 4.20743
-    },
-    {
-      "date": "May-27",
-      "year": 2027,
-      "month": 5,
-      "sofr": 4.34806
-    },
-    {
-      "date": "November-27",
-      "year": 2027,
-      "month": 11,
-      "sofr": 4.5734
-    },
-    {
-      "date": "November-28",
+      "date": "December-28",
       "year": 2028,
-      "month": 11,
-      "sofr": 4.5526
+      "month": 12,
+      "sofr": 4.5908
     },
     {
-      "date": "November-29",
+      "date": "December-29",
       "year": 2029,
-      "month": 11,
-      "sofr": 4.4929
+      "month": 12,
+      "sofr": 4.5292
     },
     {
-      "date": "November-31",
+      "date": "December-31",
       "year": 2031,
-      "month": 11,
-      "sofr": 4.4553
+      "month": 12,
+      "sofr": 4.4761
     },
     {
-      "date": "November-36",
+      "date": "December-36",
       "year": 2036,
-      "month": 11,
-      "sofr": 4.5513
+      "month": 12,
+      "sofr": 4.5539
     },
     {
-      "date": "November-46",
+      "date": "December-46",
       "year": 2046,
-      "month": 11,
-      "sofr": 4.7442
+      "month": 12,
+      "sofr": 4.7361
     },
     {
-      "date": "November-56",
+      "date": "December-56",
       "year": 2056,
-      "month": 11,
-      "sofr": 4.6864
+      "month": 12,
+      "sofr": 4.6724
     }
   ]
 }
