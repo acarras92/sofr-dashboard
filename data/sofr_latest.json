@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-01",
-  "timestamp": "2026-12-01T04:02:11.263Z",
+  "date": "2026-12-02",
+  "timestamp": "2026-12-02T11:55:47.694Z",
   "source": "CME Group — SOFR strip rates (fallback)",
-  "curveDate": "December-1-2026",
+  "curveDate": "December-2-2026",
   "forwardCurve": [
     {
       "date": "January-27",
       "year": 2027,
       "month": 1,
-      "sofr": 4.11671
+      "sofr": 4.15359
     },
     {
       "date": "March-27",
       "year": 2027,
       "month": 3,
-      "sofr": 4.22484
+      "sofr": 4.2652
     },
     {
       "date": "June-27",
       "year": 2027,
       "month": 6,
-      "sofr": 4.37923
+      "sofr": 4.43699
     },
     {
       "date": "December-27",
       "year": 2027,
       "month": 12,
-      "sofr": 4.6058
+      "sofr": 4.6622
     },
     {
       "date": "December-28",
       "year": 2028,
       "month": 12,
-      "sofr": 4.5908
+      "sofr": 4.692
     },
     {
       "date": "December-29",
       "year": 2029,
       "month": 12,
-      "sofr": 4.5292
+      "sofr": 4.648
     },
     {
       "date": "December-31",
       "year": 2031,
       "month": 12,
-      "sofr": 4.4761
+      "sofr": 4.604
     },
     {
       "date": "December-36",
       "year": 2036,
       "month": 12,
-      "sofr": 4.5539
+      "sofr": 4.6836
     },
     {
       "date": "December-46",
       "year": 2046,
       "month": 12,
-      "sofr": 4.7361
+      "sofr": 4.8604
     },
     {
       "date": "December-56",
       "year": 2056,
       "month": 12,
-      "sofr": 4.6724
+      "sofr": 4.7917
     }
   ]
 }
